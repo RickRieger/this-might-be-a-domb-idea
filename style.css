@@ -1,4 +1,18 @@
-.rotate:hover{
+/* The second image spins all the way around when you hover over it.
+   The transition is on .rotate itself (not only on :hover), so it also
+   spins back smoothly when the mouse leaves instead of snapping back. */
+.rotate {
+    transition: transform 1s;
+}
+
+.rotate:hover {
     transform: rotate(360deg);
-    transition: transform 1s; /* Equal to rotateZ(45deg) */
+}
+
+/* At 300px high, both photos are about 450px wide, wider than most phones.
+   max-width keeps them on screen, and object-fit: cover trims the sides
+   instead of squashing the picture. */
+img {
+    max-width: 100%;
+    object-fit: cover;
 }
