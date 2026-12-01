@@ -15,12 +15,13 @@ document.getElementById('item-13').style.opacity = '0.5';
 document.getElementById('item-3').innerHTML = 'I say, "Hi!"';
 
 
-document.querySelector('img').src = 'http://www.tioxic.com/wp-content/uploads/trex_4.jpg'
+// The original image link (tioxic.com) went dead, so this uses a public-domain
+// photo saved in the repo. alt text describes it for screen readers.
+document.querySelector('img').src = 'images/t-rex.jpg';
+document.querySelector('img').alt = 'Tyrannosaurus rex skeleton at the Smithsonian National Museum of Natural History';
 
 
 document.querySelector('img').style.height = '300px';
-
-document.querySelector('img').src = 'http://www.tioxic.com/wp-content/uploads/trex_4.jpg'
 
 x = document.querySelectorAll('img');
 
